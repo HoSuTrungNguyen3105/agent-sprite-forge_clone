@@ -16,6 +16,19 @@ Languages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体�
   <em>0.4 launch teaser: every frame is real ASF output.</em>
 </p>
 
+## This fork: 2D characters for EduPlay
+
+This fork exists to create **2D characters for EduPlay**, an educational
+game for primary-school children. Characters here are drawn by an image
+model (the host's Gemini in Antigravity, or a configured API route)
+through the `generate2dsprite` skill with the default HD finish —
+**not** code-drawn pixel art. `codeart2d`/PixelSpec is used only when a
+request explicitly asks for pixel art.
+
+Agents working in this repo: read [AGENTS.md](./AGENTS.md) first.
+Ready-to-paste character prompts (with a filled example):
+[docs/tao-nhan-vat-2d-eduplay.md](./docs/tao-nhan-vat-2d-eduplay.md).
+
 ## One still → a whole game-ready sprite set
 
 <p align="center">
