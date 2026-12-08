@@ -1,0 +1,564 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "3acc3487a7cd323496f2b19699b4ffaf91168312a290df98112a8440af8a1941",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#1c1428",
+      "y": "#ffd633",
+      "Y": "#f2a81d",
+      "h": "#fff394",
+      "b": "#1d3f8a",
+      "B": "#12295e",
+      "a": "#3d74d9",
+      "w": "#ffffff",
+      "W": "#d5deed",
+      "e": "#3a1e16",
+      "p": "#ff8fa3",
+      "m": "#e64865",
+      "t": "#ffbe2e",
+      "T": "#d48817"
+    },
+    "variants": {
+      "default": {}
+    }
+  },
+  "outputs": [
+    {
+      "path": "default/frames/idle_0.png",
+      "sha256": "b88d8bf0b219bb31722e3e7a958f812b63c079a1afa1620638809016dfd54973",
+      "bytes": 1229
+    },
+    {
+      "path": "default/frames/idle_1.png",
+      "sha256": "2e8becd4fd51f2369c094680d9c251fb4465835e6f9d59e8a8ebfc052f5a616e",
+      "bytes": 1244
+    },
+    {
+      "path": "default/frames/idle_2.png",
+      "sha256": "9ffcf25083ce484614a45a0bfe31c95d8a6edc8d02875594361455713a6958f5",
+      "bytes": 1225
+    },
+    {
+      "path": "default/frames/idle_3.png",
+      "sha256": "ed182f2daa17414985de45596e7b2b9ed911f0e90d020c6b06f5e1189e14a45f",
+      "bytes": 1234
+    },
+    {
+      "path": "default/frames/walk_0.png",
+      "sha256": "de64259e59dcca43e00eead0844eff396ee4258684f674b16d91bc92037d99c5",
+      "bytes": 1268
+    },
+    {
+      "path": "default/frames/walk_1.png",
+      "sha256": "7de52b48c226a006d5292e8020750c6b671395f415858e81d43aeba750ab745a",
+      "bytes": 1221
+    },
+    {
+      "path": "default/frames/walk_2.png",
+      "sha256": "ea74e246b579746fc0b2d0b0786030e695b7007bf127889243cec2b714e15e90",
+      "bytes": 1288
+    },
+    {
+      "path": "default/frames/walk_3.png",
+      "sha256": "8c10e52f94207411a220e11657aa9bf2c0eacb4d361072ff2705925868fffa77",
+      "bytes": 1261
+    },
+    {
+      "path": "default/frames/jump_0.png",
+      "sha256": "fbc45158203b5df81bfb76bdfc9eba82a6c8cf0138448a80b96733f3eb430a03",
+      "bytes": 1197
+    },
+    {
+      "path": "default/frames/jump_1.png",
+      "sha256": "382fbe2ea727dee92ec986dceada13ea5c11f362faaf35819329755c334cfe0c",
+      "bytes": 1165
+    },
+    {
+      "path": "default/frames/jump_2.png",
+      "sha256": "216096ceabea6c96bd20962d0354ea7a5c20bd6d07438d00ac46b116050e247b",
+      "bytes": 1120
+    },
+    {
+      "path": "default/frames/jump_3.png",
+      "sha256": "8a400328f8ba2fc93fdb1350cdbbb6390f8e6e2d0eef3de110dee0888b0152d6",
+      "bytes": 1184
+    },
+    {
+      "path": "default/clips.json",
+      "sha256": "53444c953cd470499be2a5556ae5022257df084d62e4fe1f6c75e798a561c3f1",
+      "bytes": 1726
+    },
+    {
+      "path": "preview-x4.png",
+      "sha256": "85e242cdf8267667ceb12ef7f8b0322d67622d22c5c47a21a769e59f06122ec6",
+      "bytes": 16850
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 10,
+        "threshold": 10
+      },
+      {
+        "id": "half_cycle_duplicates",
+        "status": "pass",
+        "value": 0.9098,
+        "threshold": 0.95,
+        "detail": {
+          "clips": [
+            {
+              "clip": "walk",
+              "frames": 4,
+              "pairs": [
+                [
+                  0,
+                  2,
+                  0.7105
+                ],
+                [
+                  1,
+                  3,
+                  0.9098
+                ]
+              ]
+            }
+          ],
+          "variant": "default"
+        }
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../star_mascot.pixelspec.json",
+        "sha256": "3acc3487a7cd323496f2b19699b4ffaf91168312a290df98112a8440af8a1941",
+        "bytes": 28307
+      }
+    ],
+    "outputs": [
+      {
+        "path": "default/frames/idle_0.png",
+        "sha256": "b88d8bf0b219bb31722e3e7a958f812b63c079a1afa1620638809016dfd54973",
+        "bytes": 1229
+      },
+      {
+        "path": "default/frames/idle_1.png",
+        "sha256": "2e8becd4fd51f2369c094680d9c251fb4465835e6f9d59e8a8ebfc052f5a616e",
+        "bytes": 1244
+      },
+      {
+        "path": "default/frames/idle_2.png",
+        "sha256": "9ffcf25083ce484614a45a0bfe31c95d8a6edc8d02875594361455713a6958f5",
+        "bytes": 1225
+      },
+      {
+        "path": "default/frames/idle_3.png",
+        "sha256": "ed182f2daa17414985de45596e7b2b9ed911f0e90d020c6b06f5e1189e14a45f",
+        "bytes": 1234
+      },
+      {
+        "path": "default/frames/walk_0.png",
+        "sha256": "de64259e59dcca43e00eead0844eff396ee4258684f674b16d91bc92037d99c5",
+        "bytes": 1268
+      },
+      {
+        "path": "default/frames/walk_1.png",
+        "sha256": "7de52b48c226a006d5292e8020750c6b671395f415858e81d43aeba750ab745a",
+        "bytes": 1221
+      },
+      {
+        "path": "default/frames/walk_2.png",
+        "sha256": "ea74e246b579746fc0b2d0b0786030e695b7007bf127889243cec2b714e15e90",
+        "bytes": 1288
+      },
+      {
+        "path": "default/frames/walk_3.png",
+        "sha256": "8c10e52f94207411a220e11657aa9bf2c0eacb4d361072ff2705925868fffa77",
+        "bytes": 1261
+      },
+      {
+        "path": "default/frames/jump_0.png",
+        "sha256": "fbc45158203b5df81bfb76bdfc9eba82a6c8cf0138448a80b96733f3eb430a03",
+        "bytes": 1197
+      },
+      {
+        "path": "default/frames/jump_1.png",
+        "sha256": "382fbe2ea727dee92ec986dceada13ea5c11f362faaf35819329755c334cfe0c",
+        "bytes": 1165
+      },
+      {
+        "path": "default/frames/jump_2.png",
+        "sha256": "216096ceabea6c96bd20962d0354ea7a5c20bd6d07438d00ac46b116050e247b",
+        "bytes": 1120
+      },
+      {
+        "path": "default/frames/jump_3.png",
+        "sha256": "8a400328f8ba2fc93fdb1350cdbbb6390f8e6e2d0eef3de110dee0888b0152d6",
+        "bytes": 1184
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "0.7.0"
+    },
+    "frames": [
+      {
+        "file": "default/frames/idle_0.png",
+        "variant": "default",
+        "frame": "idle_0",
+        "visible": 1910,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 54,
+        "l_corners": 9,
+        "outline_gaps": 0,
+        "bbox": [
+          4,
+          8,
+          64,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/idle_1.png",
+        "variant": "default",
+        "frame": "idle_1",
+        "visible": 1910,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 62,
+        "l_corners": 8,
+        "outline_gaps": 0,
+        "bbox": [
+          3,
+          9,
+          65,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/idle_2.png",
+        "variant": "default",
+        "frame": "idle_2",
+        "visible": 1903,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 53,
+        "l_corners": 8,
+        "outline_gaps": 0,
+        "bbox": [
+          4,
+          9,
+          64,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/idle_3.png",
+        "variant": "default",
+        "frame": "idle_3",
+        "visible": 1878,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 53,
+        "l_corners": 8,
+        "outline_gaps": 0,
+        "bbox": [
+          5,
+          8,
+          63,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/walk_0.png",
+        "variant": "default",
+        "frame": "walk_0",
+        "visible": 1919,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 54,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          6,
+          8,
+          64,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/walk_1.png",
+        "variant": "default",
+        "frame": "walk_1",
+        "visible": 1860,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 51,
+        "l_corners": 9,
+        "outline_gaps": 0,
+        "bbox": [
+          7,
+          7,
+          63,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/walk_2.png",
+        "variant": "default",
+        "frame": "walk_2",
+        "visible": 1909,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 51,
+        "l_corners": 8,
+        "outline_gaps": 0,
+        "bbox": [
+          5,
+          8,
+          63,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/walk_3.png",
+        "variant": "default",
+        "frame": "walk_3",
+        "visible": 1847,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 52,
+        "l_corners": 10,
+        "outline_gaps": 0,
+        "bbox": [
+          8,
+          7,
+          62,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/jump_0.png",
+        "variant": "default",
+        "frame": "jump_0",
+        "visible": 1908,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 55,
+        "l_corners": 10,
+        "outline_gaps": 0,
+        "bbox": [
+          6,
+          11,
+          63,
+          74
+        ]
+      },
+      {
+        "file": "default/frames/jump_1.png",
+        "variant": "default",
+        "frame": "jump_1",
+        "visible": 1931,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 41,
+        "l_corners": 6,
+        "outline_gaps": 0,
+        "bbox": [
+          5,
+          2,
+          64,
+          67
+        ]
+      },
+      {
+        "file": "default/frames/jump_2.png",
+        "variant": "default",
+        "frame": "jump_2",
+        "visible": 1937,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 40,
+        "l_corners": 7,
+        "outline_gaps": 0,
+        "bbox": [
+          6,
+          0,
+          63,
+          62
+        ]
+      },
+      {
+        "file": "default/frames/jump_3.png",
+        "variant": "default",
+        "frame": "jump_3",
+        "visible": 1895,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 14,
+        "orphans": 50,
+        "l_corners": 10,
+        "outline_gaps": 0,
+        "bbox": [
+          5,
+          9,
+          64,
+          74
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "star_mascot",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      68,
+      76
+    ],
+    "anchor_px": [
+      34,
+      73
+    ],
+    "outline": "solid",
+    "variants": {
+      "default": "default"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "idle_0",
+        "file": "frames/idle_0.png"
+      },
+      {
+        "index": 1,
+        "name": "idle_1",
+        "file": "frames/idle_1.png"
+      },
+      {
+        "index": 2,
+        "name": "idle_2",
+        "file": "frames/idle_2.png"
+      },
+      {
+        "index": 3,
+        "name": "idle_3",
+        "file": "frames/idle_3.png"
+      },
+      {
+        "index": 4,
+        "name": "walk_0",
+        "file": "frames/walk_0.png"
+      },
+      {
+        "index": 5,
+        "name": "walk_1",
+        "file": "frames/walk_1.png"
+      },
+      {
+        "index": 6,
+        "name": "walk_2",
+        "file": "frames/walk_2.png"
+      },
+      {
+        "index": 7,
+        "name": "walk_3",
+        "file": "frames/walk_3.png"
+      },
+      {
+        "index": 8,
+        "name": "jump_0",
+        "file": "frames/jump_0.png"
+      },
+      {
+        "index": 9,
+        "name": "jump_1",
+        "file": "frames/jump_1.png"
+      },
+      {
+        "index": 10,
+        "name": "jump_2",
+        "file": "frames/jump_2.png"
+      },
+      {
+        "index": 11,
+        "name": "jump_3",
+        "file": "frames/jump_3.png"
+      }
+    ],
+    "clips": {
+      "manifest_schema": "generate2dsprite.animation_clips.v2",
+      "manifests": {
+        "default": "default/clips.json"
+      },
+      "bundles": {
+        "default": "default/bundle"
+      },
+      "per_clip": {
+        "idle": {
+          "frames": 4,
+          "merged_empty_tail": 0
+        },
+        "walk": {
+          "frames": 4,
+          "merged_empty_tail": 0
+        },
+        "jump": {
+          "frames": 4,
+          "merged_empty_tail": 0
+        }
+      }
+    },
+    "preview": {
+      "file": "preview-x4.png",
+      "scale": 4,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

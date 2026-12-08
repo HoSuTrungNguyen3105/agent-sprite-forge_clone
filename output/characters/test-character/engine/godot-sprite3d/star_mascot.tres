@@ -1,0 +1,68 @@
+[gd_resource type="SpriteFrames" load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="frames/frame-000.png" id="1_frame0"]
+[ext_resource type="Texture2D" path="frames/frame-001.png" id="2_frame1"]
+[ext_resource type="Texture2D" path="frames/frame-002.png" id="3_frame2"]
+[ext_resource type="Texture2D" path="frames/frame-003.png" id="4_frame3"]
+[ext_resource type="Texture2D" path="frames/frame-004.png" id="5_frame4"]
+[ext_resource type="Texture2D" path="frames/frame-005.png" id="6_frame5"]
+[ext_resource type="Texture2D" path="frames/frame-006.png" id="7_frame6"]
+[ext_resource type="Texture2D" path="frames/frame-007.png" id="8_frame7"]
+[ext_resource type="Texture2D" path="frames/frame-008.png" id="9_frame8"]
+[ext_resource type="Texture2D" path="frames/frame-009.png" id="10_frame9"]
+[ext_resource type="Texture2D" path="frames/frame-010.png" id="11_frame10"]
+[ext_resource type="Texture2D" path="frames/frame-011.png" id="12_frame11"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.4285714285714286,
+"texture": ExtResource("1_frame0")
+}, {
+"duration": 1.2857142857142858,
+"texture": ExtResource("2_frame1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_frame2")
+}, {
+"duration": 1.2857142857142858,
+"texture": ExtResource("4_frame3")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 7.142857142857143
+}, {
+"frames": [{
+"duration": 1.0714285714285714,
+"texture": ExtResource("5_frame4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_frame5")
+}, {
+"duration": 1.0714285714285714,
+"texture": ExtResource("7_frame6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_frame7")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 7.142857142857143
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_frame8")
+}, {
+"duration": 1.3333333333333333,
+"texture": ExtResource("10_frame9")
+}, {
+"duration": 1.5,
+"texture": ExtResource("11_frame10")
+}, {
+"duration": 1.1666666666666667,
+"texture": ExtResource("12_frame11")
+}],
+"loop": false,
+"name": &"jump",
+"speed": 8.333333333333334
+}]
