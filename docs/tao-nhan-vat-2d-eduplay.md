@@ -37,8 +37,8 @@ Yêu cầu đồ họa:
 - Mỗi frame, chiều cao nhân vật tối thiểu 256 px.
 
 Quy trình bắt buộc:
-1. Vẽ 1 ảnh master tĩnh toàn thân trước, cho tôi xem và chờ tôi duyệt.
-2. Sau khi duyệt master, mới làm hoạt ảnh. Ưu tiên image-to-video
+1. Vẽ 1 ảnh master tĩnh toàn thân trước, KHÔNG dừng chờ tôi duyệt — làm tiếp luôn toàn bộ hoạt ảnh.
+2. Ngay sau master, làm luôn hoạt ảnh. Ưu tiên image-to-video
    (video2dsprite) nếu có đường video; nếu không, sinh từng frame
    tĩnh của mỗi hành động từ chính ảnh master rồi đóng gói bằng
    script đóng gói clip của forge. Ba hành động:
@@ -99,8 +99,8 @@ Yêu cầu đồ họa:
 - Mỗi frame, chiều cao nhân vật tối thiểu 256 px.
 
 Quy trình bắt buộc:
-1. Vẽ 1 ảnh master tĩnh toàn thân trước, cho tôi xem và chờ tôi duyệt.
-2. Sau khi duyệt master, mới làm hoạt ảnh. Ưu tiên image-to-video
+1. Vẽ 1 ảnh master tĩnh toàn thân trước, KHÔNG dừng chờ tôi duyệt — làm tiếp luôn toàn bộ hoạt ảnh.
+2. Ngay sau master, làm luôn hoạt ảnh. Ưu tiên image-to-video
    (video2dsprite) nếu có đường video; nếu không, sinh từng frame
    tĩnh của mỗi hành động từ chính ảnh master rồi đóng gói bằng
    script đóng gói clip của forge. Ba hành động:

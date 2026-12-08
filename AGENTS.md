@@ -29,9 +29,12 @@ tắc dưới đây, trừ khi người dùng nói khác ngay trong yêu cầu c
 
 ## Quy trình bắt buộc cho một nhân vật
 
-1. Vẽ **1 ảnh master tĩnh toàn thân** trước → cho người dùng xem →
-   **chờ duyệt** mới đi tiếp.
-2. Sau khi master được duyệt, làm hoạt ảnh (mỗi hành động một clip từ
+1. Vẽ **1 ảnh master tĩnh toàn thân** trước (vẽ vài bản, tự chọn bản
+   đẹp và đúng mô tả nhất). **Không dừng lại chờ duyệt giữa chừng** —
+   master chỉ là gốc để suy ra hoạt ảnh; trình bày master trong báo
+   cáo cuối nhưng làm tiếp luôn. Chỉ dừng chờ duyệt khi người dùng
+   yêu cầu rõ trong lượt đó.
+2. Ngay sau master, làm hoạt ảnh (mỗi hành động một clip từ
    chính master, qua `video2dsprite` nếu có đường video; nếu không,
    sinh từng frame tĩnh từ master rồi đóng gói bằng script của forge).
    Bộ hành động tối thiểu cho nhân vật EduPlay: **idle, walk, jump**.
